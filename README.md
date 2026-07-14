@@ -3,7 +3,7 @@
 [![Dataset](https://img.shields.io/badge/Dataset-Available-green)](#datasets)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Official implementation of **ReSQL: Self-Improving Framework for Reasoning-Aware Text-to-SQL Dataset Generation**, submitted to ACL 2026.
+Official implementation of **ReSQL: Self-Improving Framework for Reasoning-Aware Text-to-SQL Dataset Generation**, accepted to ACL 2026 Findings.
 
 ## Overview
 
